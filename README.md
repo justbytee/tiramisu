@@ -33,16 +33,12 @@ The backend is 100% C. No Python anywhere.
 Per OTA offset profiles are built in. unknown builds are refused rather
 than guessed.
 
-## Build
+# Developers 
 
-```
-aarch64-linux-gnu-gcc -O2 -pthread -Wall -Wextra -static \
-    -o tiramisu engine/tiramisu.c
-```
+| | Byte |
+| | Axiom |
 
-Zero errors. zero warnings. The binary is fully static push it to
-`/data/local/tmp/tiramisu`, `chmod 755`, and run.
-
+The developers of tiramisu made nearly everything. The ui was slightly improved using ai. We still worked on the ais improvement which left no traces of it.
 ## Deploy
 
 Assets for the kernel-space root stage are staged under
