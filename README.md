@@ -35,7 +35,7 @@ than guessed.
 
 # Developers 
 
-| | Byte | Axiom |
+| Byte | Axiom |
 |---|---|---|
 
 
