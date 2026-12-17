@@ -36,6 +36,8 @@ than guessed.
 # Developers 
 
 | | Byte | Axiom |
+|---|---|---|
+| Cool | Very Cool | Super Cool |
 
 The developers of tiramisu made nearly everything. The ui was slightly improved using ai. We still worked on the ais improvement which left no traces of it.
 ## Deploy
