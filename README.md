@@ -1,6 +1,10 @@
 ﻿<p align="center">
   <img src="assets/tiramisu.svg" width="320" alt="tiramisu">
 </p>
+<p align="center">
+  <a href="https://discord.gg/Y8UvkYaq">Join Our Discord</a>
+</p>
+
 
 # Tiramisu
 
