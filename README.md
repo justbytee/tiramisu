@@ -2,7 +2,7 @@
   <img src="assets/tiramisu.svg" width="320" alt="tiramisu">
 </p>
 <p align="center">
-  <a href="https://discord.gg/Y8UvkYaq">Join Our Discord</a>
+  <a href="https://discord.gg/xcQgEFqmp5">Join Our Discord</a>
 </p>
 
 
@@ -30,8 +30,8 @@ The backend is 100% C. No Python anywhere.
 | Kernel | `5.10.252-g3da587732ff5` | `5.10.252` |
 | OS | Android 14 | Android 14 |
 
-Per-OTA offset profiles are built in; unknown builds are refused rather
-than guessed at.
+Per OTA offset profiles are built in. unknown builds are refused rather
+than guessed.
 
 ## Build
 
