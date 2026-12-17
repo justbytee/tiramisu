@@ -1,0 +1,46 @@
+﻿<p align="center">
+  <img src="assets/tiramisu.svg" width="320" alt="tiramisu">
+</p>
+
+# Tiramisu
+
+**Standalone kernel root for Meta Quest 3 (eureka) and Quest 3S (panther).**
+
+Doesnt unlock your bootloader. No Magisk. No soft reboot.
+
+Run it directly on the headset and the process is `uid=0` in the
+**running** kernel within seconds (estimate of 2s) nothing is written to `boot.img`,
+`vbmeta` or any locked bootloader partition. From it intsalls a SukiSU Nova LKM (KernelSU
+fork) late loaded into the running kernel with `ksud` which installs
+usual `/system/bin/su` without touching the read only system
+image.
+
+The backend is 100% C. No Python anywhere.
+
+## Target
+
+| | Quest 3S | Quest 3 |
+|---|---|---|
+| Codename | `panther` | `eureka` |
+| SoC | Snapdragon XR2 Gen 2 | Snapdragon XR2 Gen 2 |
+| Kernel | `5.10.252-g3da587732ff5` | `5.10.252` |
+| OS | Android 14 | Android 14 |
+
+Per-OTA offset profiles are built in; unknown builds are refused rather
+than guessed at.
+
+## Build
+
+```
+aarch64-linux-gnu-gcc -O2 -pthread -Wall -Wextra -static \
+    -o tiramisu engine/tiramisu.c
+```
+
+Zero errors. zero warnings. The binary is fully static push it to
+`/data/local/tmp/tiramisu`, `chmod 755`, and run.
+
+## Deploy
+
+Assets for the kernel-space root stage are staged under
+`/data/local/tmp/.tms/` by the app install.
+
