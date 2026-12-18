@@ -8,7 +8,7 @@
 
 # Tiramisu
 
-**Standalone kernel root for Meta Quest 3 (eureka) and Quest 3S (panther).**
+**Standalone kernel root for Meta Quest 3 (eureka) , Quest 3S (panther) , Quest 2 (hollywood) and Quest Pro (seacliff).**
 
 Doesnt unlock your bootloader. No Magisk. No soft reboot.
 
