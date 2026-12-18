@@ -29,6 +29,8 @@ The backend is 100% C. No Python anywhere.
 | SoC | Snapdragon XR2 Gen 2 | Snapdragon XR2 Gen 2 | Snapdragon XR2 | Snapdragon XR2+ |
 | Kernel | `5.10.252-g3da587732ff5` | `5.10.252` | `4.19.325-cip132` | `4.19.325-cip132` |
 | OS | Android 14 | Android 14 | Android 10 | Android 11 |
+
+
 Per OTA offset profiles are built in. unknown builds are refused rather
 than guessed.
 
